@@ -1,0 +1,10 @@
+[project]
+name = "loki-logs-poc"
+version = "0.1.0"
+description = "POC application for logging to Grafana Loki"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "python-logging-loki>=0.3.1",
+    "requests>=2.31.0",
+]
