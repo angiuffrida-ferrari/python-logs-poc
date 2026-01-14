@@ -1,0 +1,14 @@
+version: '3'
+
+services:
+  app_service:
+    build: .
+    command: .venv/bin/python app.py
+    ports:
+      - "5000:5000"
+    networks:
+      - python-logs-poc_loki
+
+networks:
+    python-logs-poc_loki:
+      external: true

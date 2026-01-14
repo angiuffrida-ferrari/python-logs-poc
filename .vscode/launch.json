@@ -5,13 +5,18 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Uv run",
+            "name": "Uv run Flask",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/app.py",
+            "module": "flask",
+            "args": ["--app", "app.app:app", "run", "--debug"],
+            "jinja": true,
+            "justMyCode": true,
             "console": "integratedTerminal",
             "env": {
-                "PYTHONPATH": "${workspaceFolder}"
+                "PYTHONPATH": "${workspaceFolder}",
+                "FLASK_APP": "app.app:app",
+                "FLASK_DEBUG": "1"
             }
         }
     ]

@@ -5,6 +5,9 @@ description = "POC application for logging to Grafana Loki"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "flask>=3.1.2",
+    "opentelemetry-distro>=0.60b1",
+    "opentelemetry-exporter-otlp>=1.39.1",
     "python-logging-loki>=0.3.1",
     "requests>=2.31.0",
 ]
